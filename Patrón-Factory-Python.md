@@ -26,6 +26,7 @@ _______
 > - Se gana en flexibilidad, pues crear los objetos dentro de una clase con un método es siempre más flexible que hacerlo directamente, debido a que se elimina la necesidad de atar nuestra aplicación unas clases de productos concretos.
 > - Se facilitan futuras ampliaciones, puesto que se ofrece las subclases la posibilidad de proporcionar una versión extendida de un objeto, con sólo aplicar en los Productos la misma idea del método.
 > - Se facilita, en cuanto a que se hace natural, la conexión entre jerarquías de clases paralelas, que son aquellas que se generan cuando una clase delega algunas de sus responsabilidades en una clase aparte. Ambas jerarquías de clases paralelas son creadas por un mismo cliente y el patrón  establece la relación entre parejas de subclases concretas en las mismas.
+__________________
 
 #### <i class="icon-refresh"></i> Participantes del Patrón de Diseño Factory:
 
