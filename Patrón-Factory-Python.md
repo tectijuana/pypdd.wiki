@@ -7,6 +7,8 @@ En utilizar una clase constructora (al estilo del Abstract Factory) abstracta co
 #### <i class="icon-refresh"></i> Propósito:
 >Definir una interfaz para la creación de un objeto, pero permitiendo a las subclases decidir de que clase instanciarlo. Permite, por tanto, que una clase difiera la instanciación en favor de sus subclases.
 
+_________
+
 #### <i class="icon-refresh"></i> Porque utilizar el Patrón de Diseño Factory:
 
 >Una clase no puede anticipar el tipo de objeto que debe crear y quiere que sus subclases especifiquen dichos objetos.
@@ -16,6 +18,8 @@ En utilizar una clase constructora (al estilo del Abstract Factory) abstracta co
 - Cuando una clase no puede adelantar las clases de objetos que debe crear.
 - Cuando una clase pretende que sus subclases especifiquen los objetos que ella crea.
 - Cuando una clase delega su responsabilidad hacia una de entre varias subclases auxiliares y queremos tener - localizada a la subclase delegada.
+
+_______
 
 #### <i class="icon-refresh"></i> Ventajas:
 
