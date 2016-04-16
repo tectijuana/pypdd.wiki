@@ -17,6 +17,12 @@ En utilizar una clase constructora (al estilo del Abstract Factory) abstracta co
 - Cuando una clase pretende que sus subclases especifiquen los objetos que ella crea.
 - Cuando una clase delega su responsabilidad hacia una de entre varias subclases auxiliares y queremos tener - localizada a la subclase delegada.
 
+#### <i class="icon-refresh"></i> Ventajas:
+
+> - Se gana en flexibilidad, pues crear los objetos dentro de una clase con un método es siempre más flexible que hacerlo directamente, debido a que se elimina la necesidad de atar nuestra aplicación unas clases de productos concretos.
+> - Se facilitan futuras ampliaciones, puesto que se ofrece las subclases la posibilidad de proporcionar una versión extendida de un objeto, con sólo aplicar en los Productos la misma idea del método.
+> - Se facilita, en cuanto a que se hace natural, la conexión entre jerarquías de clases paralelas, que son aquellas que se generan cuando una clase delega algunas de sus responsabilidades en una clase aparte. Ambas jerarquías de clases paralelas son creadas por un mismo cliente y el patrón  establece la relación entre parejas de subclases concretas en las mismas.
+
 #### <i class="icon-refresh"></i> Participantes del Patrón de Diseño Factory:
 
 - **Producto:** Define la interfaz de los objetos que crea el método de fabricación.
@@ -27,7 +33,6 @@ En utilizar una clase constructora (al estilo del Abstract Factory) abstracta co
 #### <i class="icon-refresh"></i> Diagrama UML:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Factory_Method_UML_class_diagram.svg)
-
 
 #### <i class="icon-refresh"></i> Codigo de Factory:
 
