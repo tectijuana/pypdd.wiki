@@ -6,8 +6,17 @@ En utilizar una clase constructora (al estilo del Abstract Factory) abstracta co
 
 #### <i class="icon-refresh"></i> Porque utilizar el Patrón de Diseño Factory:
 
-> Una clase no sabe qué tipo de objeto se debe crear a petición de un usuario
->Usted quiere construir una asociación entre esta clase extensible crear y clases correspondientes a los objetos que se supone que debe crear.
+>Una clase no puede anticipar el tipo de objeto que debe crear y quiere que sus subclases especifiquen dichos objetos.
+>Hay clases que delegan responsabilidades en una o varias subclases. Una aplicación es grande y compleja y posee muchos patrones creacionales. 
+
+#### <i class="icon-refresh"></i> Participantes del Patrón de Diseño Factory:
+
+- **Creator:** Declara el método de fabricación (creación), que devuelve un objeto de tipo Product. 
+- **ConcretCreator:** Redefine el método de fabricación para devolver un producto.
+- **ProductoConcreto:** Es el resultado final. El creador se apoya en sus subclases para definir el método de fabricación que devuelve el objeto apropiado.
+#### <i class="icon-refresh"></i> Diagrama UML:
+
+![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Factory_Method_UML_class_diagram.svg)
 
 #### <i class="icon-refresh"></i> Codigo de Factory:
 
