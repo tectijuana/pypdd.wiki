@@ -16,11 +16,13 @@ En utilizar una clase constructora (al estilo del Abstract Factory) abstracta co
 - Cuando una clase no puede adelantar las clases de objetos que debe crear.
 - Cuando una clase pretende que sus subclases especifiquen los objetos que ella crea.
 - Cuando una clase delega su responsabilidad hacia una de entre varias subclases auxiliares y queremos tener - localizada a la subclase delegada.
+
 #### <i class="icon-refresh"></i> Participantes del Patrón de Diseño Factory:
 
-- **Creator:** Declara el método de fabricación (creación), que devuelve un objeto de tipo Product. 
-- **ConcretCreator:** Redefine el método de fabricación para devolver un producto.
-- **ProductoConcreto:** Es el resultado final. El creador se apoya en sus subclases para definir el método de fabricación que devuelve el objeto apropiado.
+- **Producto:** Define la interfaz de los objetos que crea el método de fabricación.
+- **ProductoConcreto:** Implementa la interfaz Producto.
+- **Creador:** Declara el método de fabricación, el cual devuelve un objeto del tipo Producto. También puede definir una implementación predeterminada del método de fabricación que devuelve un objeto ProductoConcreto. Puede llamar al método de fabricación para crear un objeto Producto.
+- **CreadorConcreto:** Redefine el método de fabricación para devolver una instancia de ProductoConcreto.
 
 #### <i class="icon-refresh"></i> Diagrama UML:
 
