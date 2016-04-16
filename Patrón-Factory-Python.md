@@ -4,11 +4,18 @@ Patrón de Diseño Factory en Python!
 #### <i class="icon-refresh"></i> Patrón de Diseño Factory Consiste:
 En utilizar una clase constructora (al estilo del Abstract Factory) abstracta con unos cuantos métodos definidos y otro(s) abstracto(s): el dedicado a la construcción de objetos de un subtipo de un tipo determinado. Es una simplificación del Abstract Factory, en la que la clase abstracta tiene métodos concretos que usan algunos de los abstractos; según usemos una u otra hija de esta clase abstracta, tendremos uno u otro comportamiento.
 
+#### <i class="icon-refresh"></i> Propósito:
+>Definir una interfaz para la creación de un objeto, pero permitiendo a las subclases decidir de que clase instanciarlo. Permite, por tanto, que una clase difiera la instanciación en favor de sus subclases.
+
 #### <i class="icon-refresh"></i> Porque utilizar el Patrón de Diseño Factory:
 
 >Una clase no puede anticipar el tipo de objeto que debe crear y quiere que sus subclases especifiquen dichos objetos.
 >Hay clases que delegan responsabilidades en una o varias subclases. Una aplicación es grande y compleja y posee muchos patrones creacionales. 
 
+#### <i class="icon-refresh"></i> Cuando utilizar el Patrón de Diseño Factory:
+- Cuando una clase no puede adelantar las clases de objetos que debe crear.
+- Cuando una clase pretende que sus subclases especifiquen los objetos que ella crea.
+- Cuando una clase delega su responsabilidad hacia una de entre varias subclases auxiliares y queremos tener - localizada a la subclase delegada.
 #### <i class="icon-refresh"></i> Participantes del Patrón de Diseño Factory:
 
 - **Creator:** Declara el método de fabricación (creación), que devuelve un objeto de tipo Product. 
