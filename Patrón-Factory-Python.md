@@ -14,9 +14,11 @@ En utilizar una clase constructora (al estilo del Abstract Factory) abstracta co
 - **Creator:** Declara el método de fabricación (creación), que devuelve un objeto de tipo Product. 
 - **ConcretCreator:** Redefine el método de fabricación para devolver un producto.
 - **ProductoConcreto:** Es el resultado final. El creador se apoya en sus subclases para definir el método de fabricación que devuelve el objeto apropiado.
+
 #### <i class="icon-refresh"></i> Diagrama UML:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Factory_Method_UML_class_diagram.svg)
+
 
 #### <i class="icon-refresh"></i> Codigo de Factory:
 
