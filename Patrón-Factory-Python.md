@@ -72,5 +72,5 @@ ___________
 
 ______
 
-#### Link de Heroku Información: https://
-#### Link de Heroku Programa: https://
+#### Link de Heroku Información: http://factory-python.herokuapp.com/
+#### Link de Heroku Programa: http://factory-python.herokuapp.com/factory/
