@@ -15,9 +15,9 @@ _________
 >Hay clases que delegan responsabilidades en una o varias subclases. Una aplicación es grande y compleja y posee muchos patrones creacionales. 
 
 #### <i class="icon-refresh"></i> Cuando utilizar el Patrón de Diseño Factory:
-- Cuando una clase no puede adelantar las clases de objetos que debe crear.
-- Cuando una clase pretende que sus subclases especifiquen los objetos que ella crea.
-- Cuando una clase delega su responsabilidad hacia una de entre varias subclases auxiliares y queremos tener - localizada a la subclase delegada.
+> - Cuando una clase no puede adelantar las clases de objetos que debe crear.
+> - Cuando una clase pretende que sus subclases especifiquen los objetos que ella crea.
+> - Cuando una clase delega su responsabilidad hacia una de entre varias subclases auxiliares y queremos tener - localizada a la subclase delegada.
 
 _______
 
