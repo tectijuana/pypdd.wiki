@@ -65,9 +65,10 @@ ___________
 				return Male(name)
 			if gender == 'F':
 				return Female(name)
-			if __name__ == '__main__':
-				factory = Factory()
-				person = factory.getPerson("Chetan", "M")
+
+	if __name__ == '__main__':
+		factory = Factory()
+		person = factory.getPerson("Chetan", "M")
 
 ______
 
