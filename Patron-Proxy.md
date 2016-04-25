@@ -4,3 +4,9 @@
 
 
 ![Patron Proxy](http://2.bp.blogspot.com/-_h43iToJzxU/T4EEMULJFJI/AAAAAAAAAcA/LoLCM6eG1HQ/s400/Proxy_example1%255B1%255D.gif)
+
+
+### Cuenta con 3 elementos esenciales:
+
+* Sujeto real: Realiza los objetivos del negocio, representada por Proxy
+* Clase proxy: 
