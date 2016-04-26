@@ -16,4 +16,9 @@ Este patrón de diseño se utiliza en situaciones cuando:
 
 1. La creación de objeto para un sujeto de clase real es costosa en términos de recursos y una creación de un objeto simple por parte de la clase del patrono Proxy puede resultar una opción mas barata. 
 2. Surge la necesidad de que un objeto debe estar protegido de un uso directo por parte de sus clientes. 
-3. Existe la necesidad de creación de un objeto para el sujeto real clase puede ser retrasada en un punto cuando realmente sea necesari   
+3. Existe la necesidad de creación de un objeto para el sujeto real clase puede ser retrasada en un punto cuando realmente sea necesario 
+
+Algunos ejemplos de la vida real son como el descrito por userpages de un patrón Proxy:
+* Un sitio web donde la caché del Proxy puede determinar el conjunto de paginas web determinadas que son solicitadas con freccuencia para atender a las solicitudes de clientes. 
+
+   
