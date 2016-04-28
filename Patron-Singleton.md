@@ -12,3 +12,4 @@ Dicho de otra manera, esta patrón busca garantizar que una clase sólo tenga un
 
 En el diagrama, la clase que es Singleton define una instancia para que los clientes puedan accederla. Esta instancia es accedida mediante un método de clase.
 
+link [heroku python.](http://singleton1.herokuapp.com/)
