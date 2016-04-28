@@ -7,6 +7,8 @@ Dicho de otra manera, esta patrón busca garantizar que una clase sólo tenga un
 * Se requiere de un acceso estandarizado y conocido públicamente.
 
 Diagrama UML
+
 <img src="https://o3xajq-sn3302.files.1drv.com/y3mAbQ_PmS3cCKvaE7KR8tHrD35CBogoLBMjv-TWutn8d1kptaQrLEbFHvuBALPhsNxaZMz08hEBeFTEHgoC2MrW0_nQZ0POf0z_pxL-fILqQQnU9Vc4S257CQALr2uJAQ0wIaBapIT7VWCgDgzmdm96hO0haK_GLj41Sp_o_vQjIM?width=177&height=154&cropmode=none" width="177" height="154" />
+
 En el diagrama, la clase que es Singleton define una instancia para que los clientes puedan accederla. Esta instancia es accedida mediante un método de clase.
 Los clientes (quienes quieren acceder a la clase Singleton) acceden a la única instancia mediante un método llamado getInstance().
